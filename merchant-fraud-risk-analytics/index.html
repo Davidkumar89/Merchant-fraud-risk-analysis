@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merchant Fraud Risk Dashboard</title>
+<style>
+body{margin:0;padding:24px;background:#f3f6fb;color:#14233d;font-family:Arial,sans-serif}
+main{max-width:1000px;margin:auto} h1{margin:0 0 4px} h2{font-size:17px;margin:0 0 12px}
+.cards,.two{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.cards div{flex:1 1 150px;background:#1f3864;color:#fff;padding:14px;font-size:13px}
+.cards b{display:block;font-size:26px}
+section{flex:1 1 360px;background:#fff;padding:16px;border:1px solid #d5deec;overflow-x:auto}
+.row{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:13px}
+.row span:first-child{width:145px} .row span+span{flex:1} .row b{width:48px;text-align:right}
+.row i{display:block;height:14px;background:#2f6fd0}
+table{width:100%;border-collapse:collapse;font-size:13px} td,th{text-align:left;padding:6px;border-bottom:1px solid #d5deec}
+a{color:#1f5fbf}
+</style></head><body><main>
+<h1>Merchant Fraud Risk Dashboard</h1>
+<p>Synthetic data, January to June 2026. Personal project. Rule test uses May and June.
+<a href="fraud_dashboard.xlsx">Download the Excel dashboard</a></p>
+<div class="cards"><div><b>29,940</b>Clean payments</div><div><b>310</b>Fraud cases</div><div><b>2.9%</b>Payments reviewed</div><div><b>28.3%</b>Fraud caught</div><div><b>10.3%</b>Alerts that are fraud</div></div>
+<div class="two"><section><h2>Fraud value per 10,000 of sales</h2><div class="row"><span>Jan</span><span><i style="width:70%"></i></span><b>123.9</b></div><div class="row"><span>Feb</span><span><i style="width:100%"></i></span><b>178.1</b></div><div class="row"><span>Mar</span><span><i style="width:74%"></i></span><b>132.5</b></div><div class="row"><span>Apr</span><span><i style="width:75%"></i></span><b>133.5</b></div><div class="row"><span>May</span><span><i style="width:100%"></i></span><b>177.7</b></div><div class="row"><span>Jun</span><span><i style="width:68%"></i></span><b>121.5</b></div></section>
+<section><h2>Riskiest segments (fraud rate)</h2><div class="row"><span>Electronics, Online</span><span><i style="width:100%"></i></span><b>2.71%</b></div><div class="row"><span>Digital Goods, Online</span><span><i style="width:87%"></i></span><b>2.37%</b></div><div class="row"><span>Travel, Online</span><span><i style="width:58%"></i></span><b>1.57%</b></div><div class="row"><span>Dining, Online</span><span><i style="width:38%"></i></span><b>1.02%</b></div><div class="row"><span>Electronics, In-store</span><span><i style="width:30%"></i></span><b>0.80%</b></div><div class="row"><span>Fashion, Online</span><span><i style="width:28%"></i></span><b>0.76%</b></div><div class="row"><span>Travel, In-store</span><span><i style="width:27%"></i></span><b>0.72%</b></div><div class="row"><span>Grocery, Online</span><span><i style="width:23%"></i></span><b>0.61%</b></div></section></div>
+<section><h2>Top 10 merchants by fraud value</h2>
+<table><tr><th>Rank</th><th>Merchant</th><th>Category</th><th>Cases</th><th>Fraud value</th></tr><tr><td>1</td><td>M0718</td><td>Electronics</td><td>1</td><td>$2,017</td></tr><tr><td>2</td><td>M0276</td><td>Electronics</td><td>2</td><td>$817</td></tr><tr><td>3</td><td>M0225</td><td>Travel</td><td>2</td><td>$638</td></tr><tr><td>4</td><td>M0761</td><td>Travel</td><td>1</td><td>$632</td></tr><tr><td>5</td><td>M0608</td><td>Digital Goods</td><td>1</td><td>$596</td></tr><tr><td>6</td><td>M0119</td><td>Electronics</td><td>2</td><td>$593</td></tr><tr><td>7</td><td>M0105</td><td>Travel</td><td>1</td><td>$589</td></tr><tr><td>8</td><td>M0109</td><td>Travel</td><td>1</td><td>$545</td></tr><tr><td>9</td><td>M0274</td><td>Travel</td><td>1</td><td>$542</td></tr><tr><td>10</td><td>M0643</td><td>Digital Goods</td><td>4</td><td>$510</td></tr></table></section>
+</main></body></html>
